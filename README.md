@@ -2080,6 +2080,7 @@
 
 ## TypeScript 
 
+- [tobi/qmd](https://github.com/tobi/qmd) - mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local
 - [h0x91b/dev-3.0](https://github.com/h0x91b/dev-3.0) - Mission control for the One Person Studio — run a fleet of AI coding agents in parallel without losing your mind. Kanban + git worktrees + tmux for Claude Code, Codex, Gemini CLI, OpenCode and any she
 - [dylanpersonguy/OpenCharts](https://github.com/dylanpersonguy/OpenCharts) - The Open Source TradingView Alternative — Free, self-hosted charting using lightweight TV and custom built in library of trading indicators, tools, etc.
 - [Klemencina/night-vision-ts](https://github.com/Klemencina/night-vision-ts) - Highly customizable charting library, created for professional traders
